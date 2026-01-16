@@ -1,8 +1,8 @@
-import { createStackNavigator } from '@react-navigation/stack';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import OrdersListScreen from '../screens/OrdersListScreen';
 import OrderDetailScreen from '../screens/OrderDetailScreen';
 
-const Stack = createStackNavigator();
+const Stack = createNativeStackNavigator();
 
 export default function AppNavigator() {
   return (

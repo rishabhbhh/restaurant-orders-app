@@ -17,5 +17,65 @@
     "items": [
       { "name": "Veg Biryani", "qty": 1, "price": 220 }
     ]
+  },
+  {
+    "id": "1025",
+    "type": "Delivery",
+    "customerName": "Neha Gupta",
+    "mobile": "9012345678",
+    "items": [
+      { "name": "Chole Bhature", "qty": 1, "price": 150 },
+      { "name": "Lassi", "qty": 2, "price": 60 }
+    ]
+  },
+  {
+    "id": "1026",
+    "type": "Dine In",
+    "customerName": "Suresh Kumar",
+    "mobile": "8899776655",
+    "items": [
+      { "name": "Masala Dosa", "qty": 2, "price": 120 },
+      { "name": "Filter Coffee", "qty": 2, "price": 50 }
+    ]
+  },
+  {
+    "id": "1027",
+    "type": "Takeaway",
+    "customerName": "Pooja Singh",
+    "mobile": "9988776655",
+    "items": [
+      { "name": "Veg Hakka Noodles", "qty": 1, "price": 180 },
+      { "name": "Manchurian", "qty": 1, "price": 160 }
+    ]
+  },
+  {
+    "id": "1028",
+    "type": "Delivery",
+    "customerName": "Rahul Mehta",
+    "mobile": "9090909090",
+    "items": [
+      { "name": "Cheese Burger", "qty": 2, "price": 140 },
+      { "name": "French Fries", "qty": 1, "price": 90 },
+      { "name": "Cold Drink", "qty": 2, "price": 45 }
+    ]
+  },
+  {
+    "id": "1029",
+    "type": "Dine In",
+    "customerName": "Anjali Patel",
+    "mobile": "9876501234",
+    "items": [
+      { "name": "Gujarati Thali", "qty": 1, "price": 260 }
+    ]
+  },
+  {
+    "id": "1030",
+    "type": "Delivery",
+    "customerName": "Karan Malhotra",
+    "mobile": "9811122233",
+    "items": [
+      { "name": "Chicken Curry", "qty": 1, "price": 280 },
+      { "name": "Jeera Rice", "qty": 1, "price": 120 }
+    ]
   }
 ]

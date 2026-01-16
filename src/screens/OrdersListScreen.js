@@ -1,4 +1,4 @@
-import { View, TextInput, FlatList, Text } from 'react-native';
+import { View, TextInput, FlatList, Text, StyleSheet } from 'react-native';
 import { useState } from 'react';
 import ordersData from '../data/orders.json';
 import OrderCard from '../components/OrderCard';
@@ -12,12 +12,13 @@ export default function OrdersListScreen({ navigation }) {
   );
 
   return (
-    <View style={{ padding: 16 }}>
+    <View style={styles.container}>
       <TextInput
-        placeholder="Search by name or order number"
+        placeholder="🔍 Search by name or order number"
         value={search}
         onChangeText={setSearch}
-        style={{ borderWidth: 1, padding: 10, marginBottom: 10 }}
+        style={styles.search}
+        placeholderTextColor="black"
       />
 
       <FlatList
@@ -26,11 +27,36 @@ export default function OrdersListScreen({ navigation }) {
         renderItem={({ item }) => (
           <OrderCard
             order={item}
-            onPress={() => navigation.navigate('OrderDetails', { order: item })}
+            onPress={() =>
+              navigation.navigate('OrderDetails', { order: item })
+            }
           />
         )}
-        ListEmptyComponent={<Text>No orders found</Text>}
+        showsVerticalScrollIndicator={false}
+        ListEmptyComponent={
+          <Text style={styles.empty}>No orders found</Text>
+        }
       />
     </View>
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#F5F5F5',
+    padding: 16,
+  },
+  search: {
+    backgroundColor: '#fff',
+    padding: 14,
+    borderRadius: 10,
+    marginBottom: 12,
+    elevation: 2,
+  },
+  empty: {
+    textAlign: 'center',
+    marginTop: 40,
+    color: '#777',
+  },
+});
