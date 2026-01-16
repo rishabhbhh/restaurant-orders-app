@@ -1,0 +1,21 @@
+[
+  {
+    "id": "1023",
+    "type": "Dine In",
+    "customerName": "Rohit Sharma",
+    "mobile": "9876543210",
+    "items": [
+      { "name": "Paneer Butter Masala", "qty": 2, "price": 180 },
+      { "name": "Butter Naan", "qty": 4, "price": 40 }
+    ]
+  },
+  {
+    "id": "1024",
+    "type": "Takeaway",
+    "customerName": "Amit Verma",
+    "mobile": "9123456789",
+    "items": [
+      { "name": "Veg Biryani", "qty": 1, "price": 220 }
+    ]
+  }
+]
